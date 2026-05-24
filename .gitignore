@@ -1,0 +1,32 @@
+# Personal study state — never commit
+progress.md
+!progress.template.md
+sessions/
+.notes/
+
+# Editor & OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.obsidian/
+*.swp
+*.swo
+
+# Python (in case any code snippets get tested)
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Spark local artifacts (in case anyone tests examples)
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Secrets
+.env
+*.key
+*.pem
+credentials*
